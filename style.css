@@ -1,0 +1,152 @@
+/* =============================
+   General Styles
+============================= */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =============================
+   Navigation Bar
+============================= */
+.w3-bar {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* =============================
+   Welcome Section
+============================= */
+.welcome-section {
+    background: url('../assets/biryani.png') no-repeat center center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+}
+
+.cafe-name {
+    font-family: 'Great Vibes', cursive;
+    font-size: 4rem;
+    color: #ff5722;
+}
+
+/* =============================
+   About Section
+============================= */
+.about-section {
+    background: url('../assets/sevpuri.png') no-repeat center center;
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+.about-section h2 {
+    margin-bottom: 20px;
+}
+
+/* =============================
+   Menu Section
+============================= */
+.menu-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.menu-section h2 {
+    margin-bottom: 40px;
+}
+
+.menu-section h3 {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #ff5722;
+}
+
+/* Menu Items */
+.menu-img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin-bottom: 10px;
+}
+
+.w3-col h4 {
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.w3-col p {
+    margin: 5px 0;
+}
+
+/* =============================
+   Contact Section
+============================= */
+.contact-section {
+    background-color: #f2f2f2;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    margin-bottom: 20px;
+}
+
+.contact-section p {
+    margin: 5px 0;
+    font-size: 1.2rem;
+}
+
+/* =============================
+   Footer
+============================= */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* =============================
+   Responsive Adjustments
+============================= */
+@media screen and (max-width: 768px) {
+    .welcome-section {
+        height: 70vh;
+    }
+
+    .cafe-name {
+        font-size: 3rem;
+    }
+
+    .menu-img {
+        max-height: 180px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .cafe-name {
+        font-size: 2.5rem;
+    }
+
+    .menu-img {
+        max-height: 150px;
+    }
+}
